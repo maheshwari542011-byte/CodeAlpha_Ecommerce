@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaCart — Smart Tech &amp; Everyday Storefront</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="return-banner-root"></div>
+    <header id="header-root" class="site-header"></header>
+
+    <main id="main-content" class="container main-shell">
+      <div id="view-root"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong class="brand-wordmark">NovaCart</strong>
+          <span class="footer-tagline">Intelligent E-Commerce Storefront • CodeAlpha Full-Stack Internship</span>
+        </div>
+        <div class="footer-meta">
+          <span>Demo Customer: <code>alex.demo@novacart.dev</code></span>
+          <span>•</span>
+          <span>Demo Admin: <code>admin@novacart.dev</code></span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="compare-tray-root"></div>
+  <div id="cart-drawer-root"></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

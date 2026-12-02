@@ -1,0 +1,11 @@
+{
+  "name": "project1-workspace",
+  "private": true,
+  "scripts": {
+    "install:backend": "npm --prefix CodeAlpha_EcommerceStore run install:backend",
+    "seed": "npm --prefix CodeAlpha_EcommerceStore run seed",
+    "start": "npm --prefix CodeAlpha_EcommerceStore start",
+    "dev": "npm --prefix CodeAlpha_EcommerceStore run dev",
+    "test": "npm --prefix CodeAlpha_EcommerceStore test"
+  }
+}

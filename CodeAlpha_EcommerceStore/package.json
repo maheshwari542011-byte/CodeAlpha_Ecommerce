@@ -1,0 +1,13 @@
+{
+  "name": "codealpha-ecommerce-store",
+  "version": "1.0.0",
+  "description": "NovaCart - Full-Stack E-Commerce Store with Intent Search, Comparison Tray, Smart Cart & Order Lifecycle Tracking (CodeAlpha Task 1)",
+  "private": true,
+  "scripts": {
+    "install:backend": "npm --prefix backend install",
+    "start": "npm --prefix backend start",
+    "dev": "npm --prefix backend run dev",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test"
+  }
+}

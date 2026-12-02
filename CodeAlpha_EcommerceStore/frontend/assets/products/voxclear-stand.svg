@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="VoxClear Pro USB-C Condenser Mic - Zero-Latency Monitoring">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf5ff"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#9333ea" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="320" cy="230" r="210" fill="url(#glow)"/>
+  <ellipse cx="320" cy="395" rx="145" ry="18" fill="#0f172a" opacity="0.09"/>
+  <g filter="url(#shadow)">
+    
+        <rect x="270" y="140" width="100" height="145" rx="45" fill="#1e293b"/>
+        <path d="M235 215 C235 310 405 310 405 215" fill="none" stroke="#475569" stroke-width="12" stroke-linecap="round"/>
+        <rect x="312" y="290" width="16" height="48" fill="#334155"/>
+        <ellipse cx="320" cy="345" rx="85" ry="18" fill="#0f172a"/>
+      
+  </g>
+  <rect x="28" y="24" width="144" height="32" rx="16" fill="#ffffff" fill-opacity="0.88" stroke="#e2e8f0"/>
+  <text x="100" y="45" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#334155">Zero-Latency Monitoring</text>
+  <text x="320" y="452" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#64748b" letter-spacing="0.4">VoxClear Pro USB-C Condenser Mic</text>
+</svg>
